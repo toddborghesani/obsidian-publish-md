@@ -2,7 +2,7 @@
 // After deploying, attach the worker to your Publish site's domain with a
 // route (e.g. "notes.example.com/*") in the Cloudflare dashboard.
 {
-  "name": "obsidian-publish-md",
+  "name": "pure-joi",
   "main": "worker.js",
   "compatibility_date": "2026-07-01",
   "vars": {
